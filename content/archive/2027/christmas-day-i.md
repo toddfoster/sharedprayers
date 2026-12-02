@@ -8,7 +8,7 @@ weekday: thursday
 rite: 4pm Holy Eucharist
 tags:
 - StL
-- xmas
+- weekday
 ---
 ## We Gather in God's Name
 {{% hymn Entrance %}}

@@ -9,7 +9,7 @@ rite: Holy Eucharist
 bcppage: 355ff.
 tags:
 - StL
-- xmas
+- weekday
 ---
 ## We Gather in God's Name
 {{% hymn Entrance "l-21" %}}
