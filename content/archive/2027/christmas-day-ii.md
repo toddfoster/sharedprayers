@@ -46,5 +46,6 @@ tags:
 {{% he/special/prologue-candles %}}
 {{% hymn Processional %}}
 {{% he/dismissal/goinpeace %}}
+{{% misc/workofchristmas %}}
 {{% nrsv %}}
 

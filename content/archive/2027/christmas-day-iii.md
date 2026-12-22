@@ -42,5 +42,6 @@ tags:
 {{% he/blessing/xmas-long %}}
 {{% hymn Processional "l-27" %}}
 {{% he/dismissal/goinpeace %}}
+{{% misc/workofchristmas %}}
 {{% nrsv %}}
 
