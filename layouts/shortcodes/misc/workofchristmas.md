@@ -2,8 +2,7 @@
 
 ### The Work of Christmas
 ##### by Howard Thurman
-<br /><br />  
-  
+` `  
 When the song of the angels is stilled,  
 When the star in the sky is gone,  
 When the kings and princes are home,  
